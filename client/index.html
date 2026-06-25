@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ShopEase — a modern demo e-commerce store built with vanilla JS, Express and MongoDB." />
+  <title>ShopEase · Modern Online Store</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <!-- Hero -->
+      <section class="hero">
+        <div>
+          <h1>Shop smarter with <span style="color:var(--color-accent)">ShopEase</span></h1>
+          <p>Discover quality electronics, fashion, home goods and more — all in one fast, modern store.</p>
+          <div style="display:flex;gap:.75rem;flex-wrap:wrap;">
+            <a href="/products" class="btn btn-accent">Shop Now</a>
+            <a href="/register" class="btn btn-outline" style="color:#fff;border-color:#fff;">Create Account</a>
+          </div>
+        </div>
+        <img class="hero-img"
+             src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=600&q=80"
+             alt="Shopping" />
+      </section>
+
+      <!-- Value props -->
+      <section class="features-row">
+        <div class="feature-card"><div class="icon">🚚</div><h4>Free Shipping</h4><p class="page-sub" style="margin:0">On every order</p></div>
+        <div class="feature-card"><div class="icon">🔒</div><h4>Secure Checkout</h4><p class="page-sub" style="margin:0">JWT-protected</p></div>
+        <div class="feature-card"><div class="icon">↩️</div><h4>Easy Returns</h4><p class="page-sub" style="margin:0">30-day policy</p></div>
+        <div class="feature-card"><div class="icon">⭐</div><h4>Top Rated</h4><p class="page-sub" style="margin:0">Loved by customers</p></div>
+      </section>
+
+      <!-- Featured products -->
+      <section>
+        <div class="row-between" style="margin-bottom:1rem;">
+          <h2 class="section-title" style="margin:0;">Featured Products</h2>
+          <a href="/products" class="btn btn-outline btn-sm">View all →</a>
+        </div>
+        <div class="product-grid" id="featured-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Core scripts (order matters) -->
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/wishlist.js"></script>
+  <script src="/js/cart-service.js"></script>
+  <script src="/js/components.js"></script>
+  <script src="/js/main.js"></script>
+  <!-- Page script -->
+  <script src="/js/home.js"></script>
+</body>
+</html>
